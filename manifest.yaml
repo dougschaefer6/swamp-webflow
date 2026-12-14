@@ -25,3 +25,7 @@ models:
   - webflow/redirect.ts
   - webflow/site_config.ts
   - webflow/webhook.ts
+
+# Resolve models, workflows and skills relative to this manifest (repo-root layout).
+paths:
+  base: manifest
