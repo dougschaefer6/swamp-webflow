@@ -10,6 +10,13 @@ authenticates via an OAuth bearer token stored in your Swamp vault.
 
 ## Models
 
+The extension ships eight models. Seven of them call the Data API v2 through the
+shared REST client and split along Webflow's own resource boundaries (sites,
+CMS collections and items, pages, redirects, site configuration and webhooks),
+while the eighth, `webflow-designer`, reaches the page-building operations the
+REST API does not expose through Webflow's hosted MCP server. Each section below
+describes how a model behaves and what it stores, then lists its methods.
+
 ### `@dougschaefer/webflow-site`
 
 Webflow sites with custom domains, locale configuration, and publishing status.
@@ -374,6 +381,8 @@ meantime.
 
 ## Installation
 
+Install the extension from the swamp registry:
+
 ```bash
 swamp extension pull @dougschaefer/webflow
 ```
@@ -510,4 +519,4 @@ alike, are tried up to three times in total: an HTTP 429 waits for `Retry-After`
 
 ## License
 
-MIT — see [LICENSE.txt](LICENSE.txt)
+MIT. See [LICENSE.txt](LICENSE.txt).
