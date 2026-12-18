@@ -1,7 +1,7 @@
 manifestVersion: 1
 name: "@dougschaefer/webflow"
 version: "2026.12.14.2"
-description: "Webflow extension — Data API v2 site publishing, CMS collection schema discovery and dry-run-first schema management (collections and fields), 301 redirects, robots.txt and well-known files, webhook subscriptions, CMS item CRUD with batch create/update/delete/publish, live-item read/create/update/unpublish, page metadata with SEO/Open Graph management, paginated and localized page DOM read/write, merge-safe page custom code, and JSON-LD structured data; plus an MCP-backed designer model for headless page creation, element building, style writes and CMS field bindings through Webflow's hosted MCP server, with OAuth refresh-token rotation persisted to a vault."
+description: "Webflow extension: Data API v2 site publishing, CMS collection schema discovery and dry-run-first schema management (collections and fields), 301 redirects, robots.txt and well-known files, webhook subscriptions, CMS item CRUD with batch create/update/delete/publish, live-item read/create/update/unpublish, page metadata with SEO/Open Graph management, paginated and localized page DOM read/write, merge-safe page custom code, and JSON-LD structured data; plus an MCP-backed designer model for headless page creation, element building, style writes and CMS field bindings through Webflow's hosted MCP server, with OAuth refresh-token rotation persisted to a vault."
 license: MIT
 repository: https://github.com/dougschaefer6/swamp-webflow
 additionalFiles:
